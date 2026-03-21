@@ -25,7 +25,7 @@
     "@capacitor/core": "^6.2.0"
   },
   "devDependencies": {
-    "electron": "^31.7.7",
+    "electron": "^41.0.3",
     "http-server": "^14.1.1"
   }
 }
