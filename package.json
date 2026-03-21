@@ -22,7 +22,7 @@
   "dependencies": {
     "@capacitor/android": "^6.2.0",
     "@capacitor/cli": "^6.2.0",
-    "@capacitor/core": "^6.2.0"
+    "@capacitor/core": "^8.2.0"
   },
   "devDependencies": {
     "electron": "^31.7.7",
